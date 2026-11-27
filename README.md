@@ -4,9 +4,9 @@ A retro arcade-styled home workout tracker. Mon/Wed/Fri schedule, alternating Da
 
 ## Run it
 
-Open `index.html` in a browser. No build step or server needed.
+hosted on https://elliot-c-2.github.io/fitness_tracker/
 
-On iPhone: host it somewhere, open in Safari → Share → Add to Home Screen.
+For iPhone set up: open in Safari → Share → Add to Home Screen.
 
 ## Structure
 
